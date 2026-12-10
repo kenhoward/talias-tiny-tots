@@ -1,7 +1,5 @@
-# talias-tiny-tots
+# Talia's Tiny Tots
 
-## Just boilerplate code until I can get to the actual project
+One-page static website for Talia's Tiny Tots, a licensed in-home daycare in Daybreak, South Jordan, UT.
 
-## Eventually by HTML5 UP
-html5up.net | @ajlkn
-Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+Open `index.html` in a browser to preview. Deployed via Netlify from `main`.
